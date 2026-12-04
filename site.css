@@ -146,3 +146,8 @@ label,.filter label,.field label{color:var(--muted);font-size:12px;font-weight:7
 
 /* Use three columns for the five remaining report summary cards on desktop. */
 @media(min-width:901px){.report-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+
+/* Plant identity below the Reports title. */
+.reports-mill{margin-top:5px;color:var(--green-dark);font-size:14px;font-weight:750;letter-spacing:.01em}
+@media(max-width:620px){.reports-mill{margin-top:3px;font-size:12px}}
