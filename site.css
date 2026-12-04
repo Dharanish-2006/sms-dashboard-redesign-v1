@@ -142,3 +142,7 @@ label,.filter label,.field label{color:var(--muted);font-size:12px;font-weight:7
 /* Keep the dashboard update time beside its report period. */
 .period-note.last-updated-inline{width:auto;margin:0 2px;white-space:nowrap;font-variant-numeric:tabular-nums}
 @media(max-width:620px){.period-note.last-updated-inline{width:auto;font-size:10px}}
+
+
+/* Use three columns for the five remaining report summary cards on desktop. */
+@media(min-width:901px){.report-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
