@@ -1088,11 +1088,9 @@
         animation-duration: 0.01ms !important;
       }
     }
-
-    
-    .bottom-nav { position: sticky; top: 68px; z-index: 9; display: flex; align-items: center; gap: 6px; max-width: 1480px; margin: 0 auto 10px; padding: 9px clamp(22px, 4vw, 54px); border-bottom: 1px solid var(--line); background: rgba(255,255,255,.94); backdrop-filter: blur(12px); }
-    .bottom-nav a { min-height: 38px; display: flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 9px; color: var(--muted); text-decoration: none; font-size: 12px; font-weight: 700; }
-    .bottom-nav a.current { background: var(--green-soft); color: var(--green-dark); }
+    .bottom-nav { position: static; z-index: auto; display: flex; align-items: center; justify-content: center; flex: 1; gap: 4px; width: auto; max-width: none; margin: 0 16px; padding: 0; border: 0; background: transparent; backdrop-filter: none; }
+    .bottom-nav a { min-height: 42px; display: flex; align-items: center; gap: 7px; padding: 8px 11px; border-radius: 0; border-bottom: 2px solid transparent; color: var(--muted); text-decoration: none; font-size: 12px; font-weight: 700; white-space: nowrap; }
+    .bottom-nav a.current { background: transparent; color: var(--green-dark); border-bottom-color: var(--green); }
     .bottom-nav svg { width: 18px; height: 18px; }
 
     @media (max-width: 700px) {
@@ -1124,8 +1122,7 @@
             </svg>
           </button>
         </div>
-      </header>
-<nav class="bottom-nav" aria-label="Main navigation"><a href="index.html" class="current" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg><span>Dashboard</span></a><a href="ricemillmart-reports.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 8L9 4l-3 8H2"/></svg><span>Reports</span></a><a href="ricemillmart-alerts.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg><span>Alerts</span></a><a href="ricemillmart-settings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="2" y1="14" x2="6" y2="14"/><line x1="10" y1="8" x2="14" y2="8"/><line x1="18" y1="16" x2="22" y2="16"/></svg><span>Settings</span></a></nav>
+      <nav class="bottom-nav" aria-label="Main navigation"><a href="index.html" class="current" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg><span>Dashboard</span></a><a href="ricemillmart-reports.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 8L9 4l-3 8H2"/></svg><span>Reports</span></a><a href="ricemillmart-alerts.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg><span>Alerts</span></a><a href="ricemillmart-settings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="2" y1="14" x2="6" y2="14"/><line x1="10" y1="8" x2="14" y2="8"/><line x1="18" y1="16" x2="22" y2="16"/></svg><span>Settings</span></a></nav></header>
 
       <main class="main" id="main">
         <div class="page-heading">
