@@ -28,8 +28,10 @@ a{color:inherit}
 .site-nav a.current{color:var(--green-dark);border-bottom-color:var(--green)}
 .site-nav svg{width:18px;height:18px}
 .site-account{order:3;display:flex;align-items:center;justify-content:flex-end;gap:10px;flex:1 1 0;min-width:0;font-size:12px;color:var(--muted)}
-.site-live{display:inline-flex;align-items:center;gap:5px;padding:5px 9px;border-radius:99px;background:#eaf5eb;color:#176b3a;font-size:10px;font-weight:800;letter-spacing:.04em}
-.site-live i{width:7px;height:7px;border-radius:50%;background:#2b9a53;box-shadow:0 0 0 3px rgba(43,154,83,.13)}
+.site-live,.site-demo{display:inline-flex;align-items:center;gap:5px;padding:5px 9px;border-radius:99px;background:#eaf5eb;color:#176b3a;font-size:10px;font-weight:800;letter-spacing:.04em}
+.site-live i,.site-demo i{width:7px;height:7px;border-radius:50%;background:#2b9a53;box-shadow:0 0 0 3px rgba(43,154,83,.13)}
+.site-demo{background:#fff5dc;color:#805a0a}
+.site-demo i{background:#bd8614;box-shadow:0 0 0 3px rgba(189,134,20,.13)}
 .site-time{font-size:11px;white-space:nowrap}
 .site-avatar{width:30px;height:30px;flex:none;display:grid;place-items:center;border-radius:50%;background:#e8f0e6;color:var(--green-dark);font-size:11px;font-weight:800}
 .site-user{white-space:nowrap}
@@ -111,4 +113,27 @@ label,.filter label,.field label{color:var(--muted);font-size:12px;font-weight:7
   .toolbar-actions .frequency{flex:1 1 120px}
   .toolbar-actions .download{flex:1 1 100%;min-height:44px;margin-top:2px}
   .ranges .range{padding:9px 4px}
+}
+
+
+/* Machine chooser: keep the horizontal scroll affordance visible on small screens. */
+.machine-strip-wrap{position:relative;min-width:0}
+.machine-scroll-cue{display:none}
+@media(max-width:620px){
+  .machines{scrollbar-width:thin;scrollbar-color:#94a99a #e9eee8;scroll-padding-inline:8px;padding-bottom:12px}
+  .machines::-webkit-scrollbar{display:block;height:5px}
+  .machines::-webkit-scrollbar-track{background:#e9eee8;border-radius:99px}
+  .machines::-webkit-scrollbar-thumb{background:#94a99a;border-radius:99px}
+  .machine-scroll-cue{position:absolute;top:0;right:0;display:inline-flex;align-items:center;padding:3px 7px;border:1px solid var(--line);border-radius:99px;background:rgba(255,255,255,.96);color:var(--green-dark);font-size:10px;font-weight:750;pointer-events:none}
+}
+
+/* Settings: compact the password form and keep its action above mobile navigation. */
+.settings-page .settings-grid{gap:14px}
+@media(max-width:620px){
+  .settings-page{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
+  .settings-page .settings-grid{grid-template-columns:minmax(0,1fr);gap:10px}
+  .settings-page .field-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .settings-page .field-grid .field:first-child{grid-column:1/-1}
+  .settings-page .primary-btn{width:100%;min-height:44px}
+  .settings-page .panel-desc{margin-bottom:10px}
 }
