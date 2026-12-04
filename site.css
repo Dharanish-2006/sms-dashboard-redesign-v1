@@ -1,0 +1,114 @@
+/* RiceMillMart shared design system — loaded last on every page so all pages look the same. */
+:root{
+  --green:#176b3a;--green-dark:#124f2c;--green-soft:#e9f4e9;
+  --ink:#1d2b22;--muted:#647168;--line:#e2e9e2;
+  --canvas:#f4f7f1;--paper:#f4f7f1;--white:#fff;
+  --amber:#88600c;--amber-soft:#fff5dc;--red:#a9443a;--red-soft:#faecea;
+  --shadow:0 10px 34px rgba(28,52,35,.055);
+  --radius-card:16px;--radius-control:11px;--control-h:44px;
+  --page-pad:clamp(22px,4vw,54px);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--canvas);color:var(--ink);font-size:15px;line-height:1.5;font-family:inherit}
+button,input,select{font:inherit}
+button,select{cursor:pointer}
+a{color:inherit}
+
+/* ---------- Header (same on every page) ---------- */
+.site-header{min-height:68px;padding:0 var(--page-pad);display:flex;align-items:center;justify-content:space-between;gap:14px;position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+.site-brand{display:flex;align-items:center;gap:11px;color:inherit;text-decoration:none;flex:1 1 0;min-width:0}
+.site-mark{width:36px;height:36px;flex:none;border-radius:11px;display:grid;place-items:center;background:var(--green);color:#fff;font-size:16px;font-weight:800;letter-spacing:-.06em}
+.site-name{display:block;font-weight:780;font-size:15px;letter-spacing:-.035em}
+.site-sub{display:block;margin-top:1px;color:var(--muted);font-size:8px;font-weight:750;letter-spacing:.15em}
+.site-nav{order:2;display:flex;align-items:center;justify-content:center;gap:4px;flex:0 0 auto}
+.site-nav a{min-height:42px;display:flex;align-items:center;gap:7px;padding:8px 12px;border-bottom:2px solid transparent;color:var(--muted);text-decoration:none;font-size:13px;font-weight:700;white-space:nowrap}
+.site-nav a:hover{color:var(--green-dark)}
+.site-nav a.current{color:var(--green-dark);border-bottom-color:var(--green)}
+.site-nav svg{width:18px;height:18px}
+.site-account{order:3;display:flex;align-items:center;justify-content:flex-end;gap:10px;flex:1 1 0;min-width:0;font-size:12px;color:var(--muted)}
+.site-live{display:inline-flex;align-items:center;gap:5px;padding:5px 9px;border-radius:99px;background:#eaf5eb;color:#176b3a;font-size:10px;font-weight:800;letter-spacing:.04em}
+.site-live i{width:7px;height:7px;border-radius:50%;background:#2b9a53;box-shadow:0 0 0 3px rgba(43,154,83,.13)}
+.site-time{font-size:11px;white-space:nowrap}
+.site-avatar{width:30px;height:30px;flex:none;display:grid;place-items:center;border-radius:50%;background:#e8f0e6;color:var(--green-dark);font-size:11px;font-weight:800}
+.site-user{white-space:nowrap}
+.site-logout{display:grid;place-items:center;padding:7px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--muted)}
+.site-logout:hover{color:var(--green-dark);border-color:#cfdacd}
+.site-logout svg{width:17px;height:17px}
+@media(max-width:1100px){.site-time{display:none}}
+@media(min-width:621px) and (max-width:900px){.site-user,.site-sub,.site-live{display:none}.site-brand,.site-account{flex:0 0 auto}.site-nav{flex:1}}
+@media(max-width:620px){
+  .site-header{min-height:62px;padding:8px 14px;backdrop-filter:none;-webkit-backdrop-filter:none;background:#fff}
+  .site-sub,.site-avatar,.site-user,.site-time{display:none}
+  body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+  .site-nav{position:fixed;z-index:40;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding:7px 6px calc(7px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:rgba(255,255,255,.97);backdrop-filter:blur(12px)}
+  .site-nav a{flex-direction:column;justify-content:center;gap:3px;min-height:48px;padding:4px 2px;border-bottom:0;border-radius:9px;font-size:11px}
+  .site-nav a.current{background:var(--green-soft)}
+  .site-nav svg{width:20px;height:20px}
+}
+
+/* ---------- Page frame ---------- */
+main,main.app,main.page{width:min(100%,1480px);max-width:none;margin:0 auto;padding:32px var(--page-pad) 48px}
+.page-head,.head{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;margin:0 0 22px}
+.eyebrow{margin:0 0 4px;color:var(--green);font-size:12px;font-weight:750;letter-spacing:.08em;text-transform:uppercase}
+h1{margin:0;font-size:clamp(27px,3vw,34px);line-height:1.15;letter-spacing:-.045em;color:var(--ink)}
+.subline,.intro,.last-updated,.live-note{margin:7px 0 0;color:var(--muted);font-size:13px;line-height:1.45}
+.intro{margin-top:9px;font-size:14px}
+.plant-select,.plant{min-width:156px;height:var(--control-h);padding:0 36px 0 13px;border:1px solid var(--line);border-radius:var(--radius-control);background-color:var(--white);color:var(--ink);font-size:15px;font-weight:650}
+@media(max-width:620px){
+  main,main.app,main.page{padding:22px 16px 32px}
+  .page-head,.head{display:grid;grid-template-columns:1fr auto;align-items:center;gap:14px 8px;margin-bottom:16px}
+  h1{font-size:25px}
+  .plant-select,.plant{min-width:112px;max-width:none;height:40px;padding:0 30px 0 10px;font-size:13px}
+}
+
+/* ---------- Cards ---------- */
+.panel,.metric,.run-card,.details-card,.machine-meta,.report-toolbar{border:1px solid var(--line);border-radius:var(--radius-card);background:var(--white);box-shadow:var(--shadow)}
+.panel{padding:20px}
+.panel h2,.section-title h2,.run-top h3,.details-card h3{margin:0;font-size:17px;line-height:1.25;letter-spacing:-.02em;color:var(--ink)}
+.panel-desc,.section-title p{margin:4px 0 14px;color:var(--muted);font-size:13px}
+.section-title{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:26px 0 12px}
+.section-title p{margin:3px 0 0}
+@media(max-width:620px){
+  .panel,.run-card,.details-card{padding:16px;border-radius:14px}
+  .metric{border-radius:14px}
+  .section-title{margin:22px 0 10px}
+}
+
+/* ---------- Form controls ---------- */
+label,.filter label,.field label{color:var(--muted);font-size:12px;font-weight:700}
+.filter label,.field label{display:block;margin:0 0 6px}
+.filter select,.field input,.phone-entry input{width:100%;height:var(--control-h);padding:0 13px;border:1px solid var(--line);border-radius:var(--radius-control);background-color:var(--white);color:var(--ink);font-size:14px;font-weight:600}
+.field input,.phone-entry input{font-weight:500}
+.primary-btn,.secondary-btn,.text-btn,.download{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:var(--control-h);padding:0 18px;border:1px solid var(--line);border-radius:var(--radius-control);background:var(--white);color:var(--ink);font-size:14px;font-weight:700}
+.primary-btn,.download{border-color:var(--green);background:var(--green);color:#fff}
+.primary-btn:hover,.download:hover{background:var(--green-dark)}
+.secondary-btn:hover,.text-btn:hover{border-color:#cfdacd;background:#f8faf7}
+.text-btn{min-height:36px;padding:0 12px;font-size:13px}
+.secondary-btn.danger,.logout-card .secondary-btn{color:var(--red)}
+.range-select,.frequency{height:38px;padding:0 10px;border:1px solid var(--line);border-radius:9px;background-color:var(--white);color:var(--ink);font-size:13px;font-weight:650}
+.range-select-label{color:var(--muted);font-size:12px;font-weight:700}
+.range{padding:9px 14px;border-radius:9px;font-size:13px}
+.auto{font-size:13px}
+:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+
+/* ---------- Readability: no tiny text ---------- */
+.state,.machine-meta-title span,.motor-times,.metric-note,.metric-head,.detail span,.run-stat span,.formula,.status-tag,.unknown-state{font-size:12px}
+.machine-name,.metric-unit{font-size:13px}
+.switch-copy span,.machine-name span,.phone-copy span,.threshold,.filter select{font-size:13px}
+.switch-copy strong,.threshold strong,.phone-copy strong{font-size:14px}
+.empty p{font-size:14px}
+@media(max-width:620px){
+  .machine-meta-title span,.motor-times,.metric-note,.metric-head,.detail span,.run-stat span,.state,.formula,.auto,.frequency,.range-select-label,.subline,.intro,.last-updated,.live-note{font-size:12px}
+  .range,.download{font-size:12px}
+  .machine-name{font-size:13px}
+}
+
+@media(max-width:620px){
+  .toolbar-actions{flex-wrap:wrap}
+  .toolbar-actions .auto{flex:1 1 auto}
+  .toolbar-actions .frequency{flex:1 1 120px}
+  .toolbar-actions .download{flex:1 1 100%;min-height:44px;margin-top:2px}
+  .ranges .range{padding:9px 4px}
+}
