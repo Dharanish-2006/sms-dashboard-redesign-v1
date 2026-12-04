@@ -137,3 +137,8 @@ label,.filter label,.field label{color:var(--muted);font-size:12px;font-weight:7
   .settings-page .primary-btn{width:100%;min-height:44px}
   .settings-page .panel-desc{margin-bottom:10px}
 }
+
+
+/* Keep the dashboard update time beside its report period. */
+.period-note.last-updated-inline{width:auto;margin:0 2px;white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:620px){.period-note.last-updated-inline{width:auto;font-size:10px}}
