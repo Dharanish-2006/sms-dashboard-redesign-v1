@@ -1100,7 +1100,9 @@
       .bottom-nav a.current { background: var(--green-soft); color: var(--green-dark); }
       .bottom-nav svg { width: 19px; height: 19px; }
     }
-  </style>
+  
+.dashboard-live{display:inline-flex;align-items:center;gap:5px;padding:5px 8px;border:1px solid rgba(36,126,71,.14);border-radius:99px;background:#eaf5eb;color:#176b3a;font-size:10px;font-weight:800;letter-spacing:.04em;white-space:nowrap}.dashboard-live i{width:7px;height:7px;border-radius:50%;background:#2b9a53;box-shadow:0 0 0 3px rgba(43,154,83,.13)}.machine-count-row{display:flex;align-items:center;gap:10px;margin-top:5px}.machine-count-row p{margin:0}.machine-count-row .summary-grid{margin:0}@media(max-width:620px){.page-title{gap:8px}.dashboard-live{padding:4px 7px;font-size:9px}.machine-count-row{gap:7px}.machine-count-row p{font-size:10px;white-space:nowrap}.machine-count-row .summary-card{min-height:34px;padding:5px 7px}.machine-count-row .summary-label{font-size:9px}.machine-count-row .summary-value{font-size:15px}}
+</style>
 <link rel="stylesheet" href="site.css"></head>
 
 <body>
@@ -1112,7 +1114,7 @@
       <main class="main" id="main">
         <div class="page-heading">
           <div class="page-title">
-            <h1>Dashboard</h1>
+            <h1>Dashboard</h1><span class="dashboard-live" aria-label="Live data"><i></i>LIVE</span>
             <span class="plant-name">PTR RICE AND DHALL MILL</span>
           </div>
 
@@ -1129,24 +1131,19 @@
                 <path d="M12 7v5l3 2" />
               </svg>Report Since 6 AM | 04.12.2026</span>
             <span class="period-note last-updated-inline">Last updated 5:14 PM IST · Data updates every 30 seconds</span>
-            <section class="summary-grid" aria-label="Machine status summary">
+            
+          </div>
+        </div>
+
+        <section aria-labelledby="machines-title">
+          <div class="section-heading machine-heading"><div><h2 id="machines-title">Machines</h2><div class="machine-count-row"><p>6 machines</p><section class="summary-grid" aria-label="Machine status summary">
               <article class="summary-card good">
                 <span class="summary-label">Running</span><strong class="summary-value">3</strong>
               </article>
               <article class="summary-card off">
                 <span class="summary-label">Off</span><strong class="summary-value">3</strong>
               </article>
-            </section>
-          </div>
-        </div>
-
-        <section aria-labelledby="machines-title">
-          <div class="section-heading machine-heading">
-            <div>
-              <h2 id="machines-title">Machines</h2>
-              <p>6 machines</p>
-            </div>
-          </div>
+            </section></div></div></div>
 
           <div class="machine-grid" id="machine-grid">
             <article class="machine-card" data-name="paddy cleaner" data-status="running">
@@ -1157,7 +1154,7 @@
                 <div class="machine-title">
                   <div class="machine-title-line">
                     <h3>Paddy Cleaner</h3>
-                    <span class="motor-badge">3.0 HP</span>
+                    
                   </div>
                 </div>
                 <span class="status running"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -1196,7 +1193,7 @@
                 <div class="machine-title">
                   <div class="machine-title-line">
                     <h3>Sheller</h3>
-                    <span class="motor-badge">10.0 HP</span>
+                    
                   </div>
                 </div>
                 <span class="status running"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -1236,7 +1233,7 @@
                 <div class="machine-title">
                   <div class="machine-title-line">
                     <h3>Paddy Separator</h3>
-                    <span class="motor-badge">2.0 HP</span>
+                    
                   </div>
                 </div>
                 <span class="status"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -1275,7 +1272,7 @@
                 <div class="machine-title">
                   <div class="machine-title-line">
                     <h3>Whitener 1</h3>
-                    <span class="motor-badge">40.0 HP</span>
+                    
                   </div>
                 </div>
                 <span class="status running"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -1315,7 +1312,7 @@
                 <div class="machine-title">
                   <div class="machine-title-line">
                     <h3>Whitener 2</h3>
-                    <span class="motor-badge">40.0 HP</span>
+                    
                   </div>
                 </div>
                 <span class="status"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
